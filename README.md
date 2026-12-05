@@ -4,6 +4,9 @@ A collection of skills for AI agents and chatbots.
 Each skill is a directory containing a `SKILL.md` file
 with instructions for the agent.
 
+
+
+
 ## Skills
 
 - **socratic-tutor** — turns an LLM into a strict personal tutor that teaches a
@@ -18,6 +21,9 @@ directory into your agent's skills folder, then ask the agent to use it
 
 With a plain chatbot, paste the body of the skill's `SKILL.md` into the chat
 (or into a custom/system prompt), followed by what you want it to do.
+
+
+
 
 ## Contributing
 
