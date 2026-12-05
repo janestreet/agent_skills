@@ -12,7 +12,13 @@ with instructions for the agent.
 
 ## How to use
 
-With a coding agent that supports the common `SKILL.md` format, copy the skill
+Install a skill with the [skills CLI](https://github.com/vercel-labs/skills):
+
+```sh
+npx skills add https://github.com/janestreet/agent_skills --skill socratic-tutor
+```
+
+Or, with a coding agent that supports the common `SKILL.md` format, copy the skill
 directory into your agent's skills folder, then ask the agent to use it
 ("teach me X").
 
