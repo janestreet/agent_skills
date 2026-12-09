@@ -1,0 +1,14 @@
+{
+  "name": "janestreet-agent-skills",
+  "description": "Agent skills from Jane Street, installable as Claude Code plugins",
+  "owner": {
+    "name": "Jane Street"
+  },
+  "plugins": [
+    {
+      "name": "socratic-tutor",
+      "source": "./socratic-tutor",
+      "description": "Structured Socratic tutoring to mastery: diagnostic placement, a skill map with levels 0-5, one question at a time, spaced review, and a final assessment"
+    }
+  ]
+}
