@@ -1,5 +1,7 @@
 # Agent skills from Jane Street
 
+[![Spark](https://spark.entire.vc/badges/janestreet-agentskills/spark.svg?style=flat&theme=orange&metric=none)](https://spark.entire.vc/prompts/janestreet-agentskills?utm_source=github&utm_medium=readme&utm_campaign=badge&utm_content=flat-orange-none)
+
 A collection of skills for AI agents and chatbots.
 Each skill is a directory containing a `SKILL.md` file
 with instructions for the agent.
